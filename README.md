@@ -22,7 +22,7 @@ A Django web application for managing and showcasing different varieties of Indi
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/atharvabarve08/django-chai-project.git
+git clone https://github.com/SahilSamal-29/django-project.git
 cd django-chai-project
 ```
 
